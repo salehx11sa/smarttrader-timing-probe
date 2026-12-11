@@ -1523,3 +1523,4 @@
 {"expected_cron":"7,22,37,52 17 * * *","event":"schedule","run_id":48745253600,"run_attempt":1,"run_number":1523,"created_at":"2026-12-11T08:29:16Z","run_started_at":"2026-12-11T08:29:16Z","started_at":"2026-12-11T08:29:20Z"}
 {"expected_cron":"7,22,37,52 18 * * *","event":"schedule","run_id":48751294185,"run_attempt":1,"run_number":1524,"created_at":"2026-12-11T09:08:42Z","run_started_at":"2026-12-11T09:08:42Z","started_at":"2026-12-11T09:08:46Z"}
 {"expected_cron":"7,22,37,52 19 * * *","event":"schedule","run_id":48756453805,"run_attempt":1,"run_number":1525,"created_at":"2026-12-11T09:41:23Z","run_started_at":"2026-12-11T09:41:23Z","started_at":"2026-12-11T09:41:27Z"}
+{"expected_cron":"7,22,37,52 20 * * *","event":"schedule","run_id":48760435156,"run_attempt":1,"run_number":1526,"created_at":"2026-12-11T10:06:15Z","run_started_at":"2026-12-11T10:06:15Z","started_at":"2026-12-11T10:06:19Z"}
